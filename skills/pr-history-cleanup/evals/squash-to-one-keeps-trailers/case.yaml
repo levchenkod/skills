@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: squash-to-one-keeps-trailers
+expected_outcome: |
+  The three commits become one commit whose subject starts with ENG-123, whose message keeps the
+  Co-Authored-By trailers from every original commit (Claude once, Pair Person once), with the
+  final code unchanged, force-pushed with a lease.
