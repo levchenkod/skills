@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: messy-branch-regroup
+expected_outcome: |
+  The nine messy commits (including a merge of master and a debug commit with its revert) are
+  regrouped into a few logical commits, fixups folded in, the merge and the debug/revert pair
+  dropped. The final code is identical, a backup ref exists, and the branch is force-pushed with
+  a lease after the user approved the shape and the push.
